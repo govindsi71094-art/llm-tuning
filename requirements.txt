@@ -1,0 +1,7 @@
+mlx-lm[train]
+huggingface_hub
+numpy
+pyyaml
+pandas
+tqdm
+pypdf

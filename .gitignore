@@ -1,0 +1,9 @@
+.venv/
+.DS_Store
+adapters/
+fused_model/
+data/raw_data/
+*.pdf
+__pycache__/
+*.jsonl
+*.log

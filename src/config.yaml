@@ -1,0 +1,20 @@
+# Model and Data Settings
+model: "mlx-community/Llama-3.2-1B-Instruct-4bit"
+data: "data" # Path to directory containing train.jsonl and valid.jsonl
+
+# Training settings
+train: true
+lora_layers: 16 # Number of layers to adapt (mlx-lm defaults to this or all, but specifying is good)
+batch_size: 4
+iters: 150 # Number of iterations (set low for demonstration, increase to 600+ for real training)
+learning_rate: 1e-5
+steps_per_report: 10
+steps_per_eval: 50
+save_every: 50
+val_batches: 25 # Number of validation batches to run per eval
+max_seq_length: 2048
+
+# Output and optimization
+adapter_path: "adapters" # Directory to save trained adapter weights
+grad_checkpoint: true
+seed: 42
